@@ -23,7 +23,7 @@ Description: "Contains the FHIRcast event id of the event that was successfully 
 * parameter[relatedEvent].valueIdentifier.system ^short = "The FHIRcast eventid identifier system."
 * parameter[relatedEvent].valueIdentifier.value 1..1 MS
 
-Instance: FHIRcastSyncSuccessContext-Example
+Instance: FHIRcastSyncSuccessParameters-Example
 InstanceOf: FHIRcastSyncSuccessContext
 Description: "Example FHIRcast syncSuccess event context."
 Usage: #example
