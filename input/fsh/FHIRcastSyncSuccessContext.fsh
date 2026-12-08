@@ -16,7 +16,7 @@ Description: "Contains the FHIRcast event id of the event that was successfully 
 * parameter[relatedEvent] ^short = "The successfully synchronized event."
 * parameter[relatedEvent] ^definition = "The FHIRcast event id of the event that was successfully synchronized to."
 * parameter[relatedEvent].value[x] 1..1
-* parameter[relatedEvent].value[x] Identifier
+* parameter[relatedEvent].value[x] only Identifier
 * parameter[relatedEvent].value[x] ^short = "The FHIRcast event id of the related event."
 * parameter[relatedEvent].valueIdentifier.system 1..1 MS
 * parameter[relatedEvent].valueIdentifier.system = "http://hl7.org/fhir/uv/fhircast/eventid" (exactly)
