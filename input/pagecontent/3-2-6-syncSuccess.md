@@ -13,8 +13,6 @@ A `SyncSuccess` MAY be sent by the Hub when all subscribers have either:
 1. Responded to a context change event with a 200.
 2. Responded to a context change event with a 202, followed by a SyncSuccess.
 
-`SyncSuccess` is not used when a Subscriber responds to an `*-update` or `*-select` event.
-
 ### Context
 
 {:.grid}
