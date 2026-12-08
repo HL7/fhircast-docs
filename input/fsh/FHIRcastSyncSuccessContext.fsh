@@ -24,7 +24,7 @@ Description: "Contains the FHIRcast event id of the event that was successfully 
 * parameter[relatedEvent].valueIdentifier.value 1..1 MS
 
 Instance: FHIRcastSyncSuccessParameters-Example
-InstanceOf: FHIRcastSyncSuccessContext
+InstanceOf: FHIRcastSyncSuccessParameters
 Description: "Example FHIRcast syncSuccess event context."
 Usage: #example
 * parameter[relatedEvent]
